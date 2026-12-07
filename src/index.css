@@ -1,0 +1,13 @@
+#card{
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;  
+}
+#card div{
+  box-shadow: 3px 4px 5px gray;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 30px;
+  width: 300px;
+  background-color: #05ddf5cb
+}
